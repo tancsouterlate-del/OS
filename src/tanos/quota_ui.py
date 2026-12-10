@@ -4,6 +4,7 @@ import asyncio
 import logging
 import os
 import re
+import time
 from datetime import datetime
 
 import aiohttp
@@ -123,6 +124,7 @@ class Quotas(commands.Cog):
         self.workflow = asyncio.Lock()
         self.ready = False
         self.recover_shifts = True
+        self.roster_checked = 0.0
         self.people = {}
         self.all_people = {}
         self.layouts = {}
@@ -153,14 +155,18 @@ class Quotas(commands.Cog):
         member = await interaction.guild.fetch_member(interaction.user.id)
         return not member.bot and any(role.id in ROLES for role in member.roles)
 
-    async def refresh(self):
+    async def refresh_roster(self):
         self.all_people = await roster(self.http)
+        self.roster_checked = time.monotonic()
         excluded = await self.db.discharged()
         self.people = {
             uid: rp
             for uid, rp in self.all_people.items()
             if uid not in excluded and rp["username"].casefold() not in IGNORED_QUOTA_USERS
         }
+
+    async def refresh(self):
+        await self.refresh_roster()
         self.layouts = await asyncio.to_thread(self.sheets.read)
 
     async def complete_discharge(self, uid, record):
@@ -278,8 +284,8 @@ class Quotas(commands.Cog):
             uid = parsed["user_id"]
             if uid in await self.db.discharged():
                 return
-            if uid not in self.people:
-                await self.refresh()
+            if uid not in self.people and time.monotonic() - getattr(self, "roster_checked", 0.0) >= 60:
+                await self.refresh_roster()
             person = self.all_people.get(uid)
             if person and person["username"].casefold() in IGNORED_QUOTA_USERS:
                 return
