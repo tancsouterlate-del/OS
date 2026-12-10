@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "community_guild_id": 1084917060125069412,
+  "suggestion_channel_id": 1084917356419096647,
+  "dev_guild_id": 1085698406439202877,
+  "review_channel_id": 1089548190577086577,
+  "featured_channel_id": 1370158487312662529,
+  "review_role_ids": [
+    1086787085131845722
+  ],
+  "yes_emoji_id": 1558582282279846039,
+  "no_emoji_id": 1558582302118903888,
+  "threshold": 10
+}

@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "guild_id": 1513570137905692832,
+  "review_channels": {
+    "game": 1566643636894965760,
+    "discord": 1566644283115569162
+  },
+  "storage_channel_id": 1513864922768080988,
+  "ticket_category_id": 1566646030626332813,
+  "game_ban_log": {
+    "guild_id": 1084136511240405012,
+    "channel_id": 1084588581215014972
+  },
+  "storage_channels": {
+    "game": 1513871860725579926,
+    "discord": 1513864922768080988
+  }
+}

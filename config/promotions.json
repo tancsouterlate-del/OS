@@ -1,0 +1,141 @@
+{
+  "enabled": true,
+  "intake": "discord",
+  "roblox_group_id": 32586058,
+  "discord_guild_id": 1084917060125069412,
+  "passed_channel_id": 1509742955206938734,
+  "failed_channel_id": 1509743004577955911,
+  "feedback_channel_id": 1084917351956357230,
+  "allowed_place_ids": [
+    99135049788585
+  ],
+  "applications": {
+    "Priority D": {
+      "required_rank": 1,
+      "target_rank": 3,
+      "review_channel_id": 1120123353865400401,
+      "questions": [
+        "What is the Monarch Corporation?",
+        "How did you find us?",
+        "What are the 3 Classes you can apply for?",
+        "What is the name of the rulebook used by the Monarch Corporation and its importance?",
+        "Are you planning on joining any departments?"
+      ]
+    },
+    "Priority C": {
+      "required_rank": 3,
+      "target_rank": 4,
+      "review_channel_id": 1120123401491726516,
+      "questions": [
+        "What is the Monarch Corporation security force named?",
+        "Describe where you are and aren't allowed to go into in TS-Z.",
+        "When was the Monarch Corporation founded? [Lore]",
+        "What is the Monarch Human Service (Regulations Department)?",
+        "What is the Research Institute (Innovation Department) and its importance?",
+        "What guns are Monarch Corporation Members allowed to use?"
+      ]
+    },
+    "Priority B": {
+      "required_rank": 4,
+      "target_rank": 5,
+      "review_channel_id": 1120123428641443850,
+      "questions": [
+        "When someone breaks a law, where do you report it?",
+        "During a raid all NCM must evacuate the site being raided or reach an emergency shelter and stay there until the raid is over. Describe how you are required to act on-site.",
+        "What is the Class-X Overwatch and its importance?",
+        "What department maintains the logistics of the Monarch Corporation?"
+      ]
+    }
+  },
+  "department_applications": {
+    "The Directive": {
+      "enabled": true,
+      "minimum_priority_rank": 1,
+      "roblox_group_id": 33850667,
+      "target_rank": 2,
+      "auto_rank": true,
+      "discord_guild_id": 1209227192446230528,
+      "review_channel_id": 1209231778599145513,
+      "passed_channel_id": 1528505932794040390,
+      "failed_channel_id": 1559051212622397450,
+      "questions": [
+        "What is The Directive?",
+        "Who's The Directive Overseer?",
+        "What's The Directive's job in-game?",
+        "Who is allowed to host raids?",
+        "Are you currently in The Directive Group?"
+      ],
+      "required_rank": 1
+    },
+    "Monarch Human Services": {
+      "enabled": true,
+      "minimum_priority_rank": 5,
+      "auto_rank": false,
+      "discord_guild_id": 1216350036716158996,
+      "review_channel_id": 1216350127237894245,
+      "passed_channel_id": 1554068913686581379,
+      "failed_channel_id": 1554068964924071956,
+      "questions": [
+        "Why do you want to join the Regulations Department?",
+        "What experience do you have with rules enforcement?",
+        "How would you handle a rule violation by a superior?",
+        "What makes you suitable for this role?",
+        "Have you sent a join request to the group?"
+      ],
+      "roblox_group_id": 33123254
+    },
+    "Logistics and Engineering Services": {
+      "enabled": true,
+      "minimum_priority_rank": 3,
+      "auto_rank": false,
+      "discord_guild_id": 1120366117517545593,
+      "review_channel_id": 1508893962793128139,
+      "passed_channel_id": 1551907757949456424,
+      "failed_channel_id": 1551907787343396946,
+      "roblox_group_id": 32586482,
+      "questions": [
+        "Out of every department, what specifically brought your interest to LES?",
+        "In a team, what role do you generally take on?",
+        "Why do you believe that LES is an important department?",
+        "What duty do you believe should be the highest priority for a member of LES?",
+        "Quality over Quantity, or Quantity over Quality? Why?",
+        "What do you hope to achieve from joining LES?",
+        "Have you sent a join request to the group?"
+      ]
+    },
+    "Research Institute": {
+      "enabled": true,
+      "minimum_priority_rank": 3,
+      "auto_rank": false,
+      "discord_guild_id": 1084803746783051786,
+      "review_channel_id": 1215396140413878392,
+      "passed_channel_id": 1547686320770523266,
+      "failed_channel_id": 1547686979741687839,
+      "questions": [
+        "Why do you want to join the Innovation Department?",
+        "What skills can you bring to the department?",
+        "Have you had any previous experience in research or development?",
+        "How would you handle a containment breach scenario?",
+        "Have you sent a join request to the group?"
+      ],
+      "roblox_group_id": 32605966
+    },
+    "Security Corps": {
+      "enabled": true,
+      "minimum_priority_rank": 3,
+      "auto_rank": false,
+      "discord_guild_id": 1120366293304999936,
+      "review_channel_id": 1508140428887724225,
+      "passed_channel_id": 1559059646558240808,
+      "failed_channel_id": 1559059715026067576,
+      "questions": [
+        "Why do you want to join the Security Corps?",
+        "What experience do you have with combat or security roles?",
+        "How would you handle a hostile intruder?",
+        "Are you able to follow orders from superiors?",
+        "Have you sent a join request to the group?"
+      ],
+      "roblox_group_id": 33089530
+    }
+  }
+}

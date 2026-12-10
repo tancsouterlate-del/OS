@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv
+.git
+.tools
+.railway
+.railway-upload
+data
+backups
+tests
+__pycache__
+*.pyc
+*.log
+.pytest_cache
+.ruff_cache

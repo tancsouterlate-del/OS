@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "community_guild_id": 1084917060125069412,
+  "review_guild_id": 1277992767313674394,
+  "roblox_group_id": 32586058,
+  "history_backfill_enabled": true,
+  "dyno_log_channel_id": 1150131652731879484,
+  "dyno_webhook_ids": [
+    1150132716482875496
+  ],
+  "dyno_bot_ids": [
+    155149108183695360
+  ]
+}

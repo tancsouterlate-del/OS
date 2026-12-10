@@ -1,0 +1,46 @@
+{
+  "mapping_status": "Confirmed by user on 2026-10-10",
+  "branding": {
+    "corporation_logo_file": "monarch.png",
+    "department_logo_files": {
+      "class_x": "monarch.png",
+      "security": "security.png",
+      "research": "research.png",
+      "logistics": "logistics.png",
+      "intelligence": "intelligence.png",
+      "directive": "directive.png",
+      "human_services": "human_services.webp"
+    },
+    "corporation_logo_url": null,
+    "department_logo_urls": {
+      "main_boa": null,
+      "class_x": null,
+      "intelligence": null,
+      "security": null,
+      "directive": null,
+      "human_services": null,
+      "research": null,
+      "logistics": null
+    }
+  },
+  "areas": {
+    "main_boa": {"channel_group": "group_7"},
+    "class_x": {"channel_group": "group_8"},
+    "intelligence": {"channel_group": "group_3"},
+    "security": {"channel_group": "group_4"},
+    "directive": {"channel_group": "group_5"},
+    "human_services": {"channel_group": "group_6"},
+    "research": {"channel_group": "group_2"},
+    "logistics": {"channel_group": "group_1"}
+  },
+  "channel_groups": {
+    "group_1": {"proposals": 1503350284510826506, "discussion": 1503350302366105820, "passed": 1503353056669208576, "failed": 1503350315423109130},
+    "group_2": {"proposals": 1503350212977098793, "discussion": 1503350234300944395, "passed": 1503353038742491176, "failed": 1503350249559949402},
+    "group_3": {"proposals": 1503349899033444392, "discussion": 1503349921024315482, "passed": 1503352924078604369, "failed": 1503350010987810836},
+    "group_4": {"proposals": 1503757683096948766, "discussion": 1503757702583550052, "passed": 1503757730408562860, "failed": 1503757754060509216},
+    "group_5": {"proposals": 1503350072082038804, "discussion": 1503350090733977600, "passed": 1503352979695210496, "failed": 1503350104164143164},
+    "group_6": {"proposals": 1503350145520111770, "discussion": 1503350159029964970, "passed": 1503353023965958226, "failed": 1503350176390058117},
+    "group_7": {"proposals": 1503349959779422339, "discussion": 1503349978469371985, "passed": 1503352940612681808, "failed": 1503350034794676244},
+    "group_8": {"proposals": 1503349822911152199, "discussion": 1503349863797227614, "passed": 1503352909025247232, "failed": 1503349994223304775}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "kind": "bug",
+  "community_guild_id": 1084917060125069412,
+  "suggestion_channel_id": 1084917359426412664,
+  "dev_guild_id": 1085698406439202877,
+  "review_channel_id": 1408840563679039548,
+  "featured_channel_id": 1084917360642773153,
+  "review_role_ids": [1086787085131845722],
+  "acknowledgement_emoji": "🐛"
+}

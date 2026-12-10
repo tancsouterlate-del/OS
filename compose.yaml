@@ -1,0 +1,31 @@
+services:
+  primary-db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: tanos_primary
+      POSTGRES_PASSWORD: ${PRIMARY_DB_PASSWORD:?Set PRIMARY_DB_PASSWORD in .env}
+      POSTGRES_DB: tanos_primary
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["primary-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tanos_primary -d tanos_primary"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  ledger-db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: tanos_ledger
+      POSTGRES_PASSWORD: ${LEDGER_DB_PASSWORD:?Set LEDGER_DB_PASSWORD in .env}
+      POSTGRES_DB: tanos_ledger
+    ports: ["127.0.0.1:5434:5432"]
+    volumes: ["ledger-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tanos_ledger -d tanos_ledger"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  primary-data:
+  ledger-data:
+
